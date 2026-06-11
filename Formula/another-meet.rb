@@ -5,21 +5,21 @@
 class AnotherMeet < Formula
   desc "A CLI tool to create, join, schedule, and invite people to Google Meet meetings from the terminal"
   homepage "https://github.com/parjanyaacoder/another-meet"
-  version "1.0.3"
+  version "1.0.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.3/another-meet_1.0.3_darwin_amd64.tar.gz"
-      sha256 "7fb36e3efe3dd49f686e6f44f30c65762225fc6f8b247c5880ad1fc79e3a7d23"
+      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.4/another-meet_1.0.4_darwin_amd64.tar.gz"
+      sha256 "15787b14c08964881185f6c74259e3b3ab225672c7b30a78261aab8740d781c4"
 
       define_method(:install) do
         bin.install "another-meet"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.3/another-meet_1.0.3_darwin_arm64.tar.gz"
-      sha256 "7ca3aedaa3ea4f674aaded6776ee13128d40581421a21d04b6867f12244dcd8e"
+      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.4/another-meet_1.0.4_darwin_arm64.tar.gz"
+      sha256 "4b223b896ba6c6c4e29e73e9804ad969b840f3ca48fa4425963323368fda9aa3"
 
       define_method(:install) do
         bin.install "another-meet"
@@ -29,15 +29,15 @@ class AnotherMeet < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.3/another-meet_1.0.3_linux_amd64.tar.gz"
-      sha256 "1a65676f1cec94ab8e365ae9f42959ea9af5d8ef8d100469abc4a6b7346573fe"
+      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.4/another-meet_1.0.4_linux_amd64.tar.gz"
+      sha256 "3e7b54669bbbb69cc4404c42aa32f2c1bd901eaa713fbe4261efbb415ae28de5"
       define_method(:install) do
         bin.install "another-meet"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.3/another-meet_1.0.3_linux_arm64.tar.gz"
-      sha256 "60aafe2439bb8c4ea1560a4a171e20f352a90a822f3f7d459f49966f3e6a2aec"
+      url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.0.4/another-meet_1.0.4_linux_arm64.tar.gz"
+      sha256 "9e6160c7287e3e919c76dc3aa26d0c00e95bc20a121d98a6e877c7e3961d8ed0"
       define_method(:install) do
         bin.install "another-meet"
       end
