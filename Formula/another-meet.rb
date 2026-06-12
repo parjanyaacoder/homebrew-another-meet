@@ -11,7 +11,7 @@ class AnotherMeet < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.1.0/another-meet_1.1.0_darwin_amd64.tar.gz"
-      sha256 "79315dec9c10ae0a6c565aa826b4747655edcfe921c3dfdd95c8e185914beb24"
+      sha256 "ff3354806caa4edd7e53a8d7d9e295812dd25f5ccc721d217cf522ebb1b137de"
 
       define_method(:install) do
         bin.install "another-meet"
@@ -19,7 +19,7 @@ class AnotherMeet < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.1.0/another-meet_1.1.0_darwin_arm64.tar.gz"
-      sha256 "562312f4e0ba2c9312690217faa5891488f6f42c2a4d6fb6172d710bda8fcb44"
+      sha256 "f0bc3c2bc69e201bff146cb0c682a63698b13a1b03511ca2eb8e43ae525f32e5"
 
       define_method(:install) do
         bin.install "another-meet"
@@ -30,14 +30,14 @@ class AnotherMeet < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.1.0/another-meet_1.1.0_linux_amd64.tar.gz"
-      sha256 "e36067e0116ce0d766b119460f7f9a543c2747fc7c07941d124b2f4d34c19d91"
+      sha256 "01bec168d662f6da60efa08afe07236deed838d681af4b81e442c87d16ffbd04"
       define_method(:install) do
         bin.install "another-meet"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/parjanyaacoder/another-meet/releases/download/v1.1.0/another-meet_1.1.0_linux_arm64.tar.gz"
-      sha256 "d8178a786f5274fbf389d3937a219890c9b0d8d454808a6a7fe3f1db163f09ac"
+      sha256 "6a6a84f12e2602d1293b89e6604cac084e3f8a3c99aed5ed84272e06129064da"
       define_method(:install) do
         bin.install "another-meet"
       end
